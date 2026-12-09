@@ -1,18 +1,19 @@
 {
-  "name": "flax",
-  "version": "1.0.0",
-  "title": "مكتبة flax للغة APL",
-  "description": "الشبكات العصبية على JAX. كلمات عربية للغة APL تلف حزمة flax.",
-  "entry": "flax_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flax"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flax"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flax"
+ "name": "flax",
+ "version": "1.0.0",
+ "title": "مكتبة flax للغة APL",
+ "description": "الشبكات العصبية على JAX. كلمات عربية للغة APL تلف حزمة flax.",
+ "entry": "flax_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flax"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flax"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flax",
+ "package": "flax"
 }
